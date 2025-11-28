@@ -66,7 +66,3 @@ def batch_process(input_folder: str, output_folder: str):
             print(f"Saved: {out_path}")
         else:
             print(f"Skipped: {in_path}")
-
-
-def process_run(input_folder: str, output_folder: str):
-    batch_process(input_folder, output_folder)
